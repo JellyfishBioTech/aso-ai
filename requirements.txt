@@ -1,3 +1,5 @@
 patent_client==5.0.18
 pandas==2.2.3
 requests==2.32.3
+Django==5.1.4
+Pillow==11.1.0

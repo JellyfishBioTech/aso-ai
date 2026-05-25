@@ -1,0 +1,6 @@
+{% extends 'challenge/base.html' %}
+{% block content %}
+<h2>Submit for {{ problem.title }}</h2>
+<form method="post">{% csrf_token %}{{ form.as_p }}<button type="submit">Submit</button></form>
+<p>Allowed symbols: U, D, L, R. Score = length (smaller is better), invalid => 0.</p>
+{% endblock %}

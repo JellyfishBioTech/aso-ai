@@ -1,0 +1,12 @@
+{% extends 'challenge/base.html' %}
+{% block content %}
+<h2>Results table</h2>
+<table border="1" cellpadding="6">
+<tr><th>Problem</th><th>User</th><th>Best score</th></tr>
+{% for row in rows %}
+  <tr><td>{{ row.problem__title }}</td><td>{{ row.user__username }}</td><td>{{ row.best_score }}</td></tr>
+{% empty %}
+  <tr><td colspan="3">No valid submissions yet.</td></tr>
+{% endfor %}
+</table>
+{% endblock %}

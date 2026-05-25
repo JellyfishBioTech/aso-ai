@@ -1,0 +1,13 @@
+{% extends 'challenge/base.html' %}
+{% block content %}
+<h2>Problems</h2>
+<ul>
+{% for problem in problems %}
+  <li>
+    <b>{{ problem.title }}</b><br>
+    <img src="{{ problem.image.url }}" alt="{{ problem.title }}" width="300"><br>
+    <a href="{% url 'submit_solution' problem.id %}">Submit moves</a>
+  </li>
+{% empty %}<li>No problems yet.</li>{% endfor %}
+</ul>
+{% endblock %}

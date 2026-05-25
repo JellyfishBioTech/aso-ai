@@ -1,0 +1,5 @@
+{% extends 'challenge/base.html' %}
+{% block content %}
+<h2>Participant registration</h2>
+<form method="post">{% csrf_token %}{{ form.as_p }}<button type="submit">Create account</button></form>
+{% endblock %}
